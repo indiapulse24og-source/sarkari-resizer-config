@@ -1,0 +1,13 @@
+{
+  "name": "sarkari-resizer-config",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automated daily Sarkari exam notifications and photo/signature preset config for FormReady",
+  "scripts": {
+    "sync-exams": "node scripts/fetch-exams.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "rss-parser": "^3.13.0"
+  }
+}
