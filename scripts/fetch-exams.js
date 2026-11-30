@@ -9,36 +9,132 @@ const RSS_FEEDS = [
   { name: 'FreeJobAlert', url: 'https://www.freejobalert.com/feed/' },
   { name: 'GovtJobsBlog', url: 'https://govtjobsblog.in/feed/' },
   { name: 'GovtJobsDiary', url: 'https://govtjobsdiary.com/feed/' },
-  { name: 'GoogleNews', url: 'https://news.google.com/rss/search?q=(SSC+OR+UPSC+OR+IBPS+OR+RRB)+recruitment+notification+online+form&hl=en-IN&gl=IN&ceid=IN:en' }
+  {
+    name: 'GoogleNewsCentral',
+    url: 'https://news.google.com/rss/search?q=(SSC+OR+UPSC+OR+IBPS+OR+RRB)+recruitment+notification+online+form&hl=en-IN&gl=IN&ceid=IN:en'
+  },
+  {
+    name: 'GoogleNewsStateBoards',
+    url: 'https://news.google.com/rss/search?q=(WBPSC+OR+WBPRB+OR+UPPSC+OR+UPSSSC+OR+BPSC+OR+MPSC+OR+RPSC+OR+TNPSC+OR+KPSC+OR+OPSC+OR+DSSSB)+recruitment+notification&hl=en-IN&gl=IN&ceid=IN:en'
+  }
 ];
 
 const OFFICIAL_PORTALS = [
   { org: 'SSC', url: 'https://ssc.gov.in/', applyUrl: 'https://ssc.gov.in/' },
   { org: 'UPSC', url: 'https://www.upsc.gov.in/advertisements/', applyUrl: 'https://upsconline.nic.in/' },
   { org: 'IBPS', url: 'https://www.ibps.in/', applyUrl: 'https://www.ibps.in/' },
-  { org: 'RRB', url: 'https://www.rrbcdg.gov.in/', applyUrl: 'https://www.rrbapply.gov.in/' }
+  { org: 'RRB', url: 'https://www.rrbcdg.gov.in/', applyUrl: 'https://www.rrbapply.gov.in/' },
+  { org: 'WBPSC', url: 'https://psc.wb.gov.in/', applyUrl: 'https://psc.wb.gov.in/' },
+  { org: 'WBPRB', url: 'https://prb.wb.gov.in/', applyUrl: 'https://prb.wb.gov.in/' },
+  { org: 'UPPSC', url: 'https://uppsc.up.nic.in/', applyUrl: 'https://uppsc.up.nic.in/' },
+  { org: 'BPSC', url: 'https://www.bpsc.bih.nic.in/', applyUrl: 'https://onlinebpsc.bihar.gov.in/' },
+  { org: 'MPSC', url: 'https://mpsc.gov.in/', applyUrl: 'https://mpsconline.gov.in/' },
+  { org: 'RPSC', url: 'https://rpsc.rajasthan.gov.in/', applyUrl: 'https://sso.rajasthan.gov.in/' },
+  { org: 'TNPSC', url: 'https://www.tnpsc.gov.in/', applyUrl: 'https://apply.tnpscexams.in/' },
+  { org: 'OPSC', url: 'https://www.opsc.gov.in/', applyUrl: 'https://www.opsc.gov.in/' },
+  { org: 'DSSSB', url: 'https://dsssb.delhi.gov.in/', applyUrl: 'https://dsssbonline.nic.in/' }
 ];
 
 const BOARD_SPECS = {
   SSC: {
     applyUrl: 'https://ssc.gov.in/',
-    photo: { widthPx: 413, heightPx: 531, minKb: 20, maxKb: 50, format: 'JPEG', notes: '3.5cm x 4.5cm, light background' },
+    photo: { widthPx: 413, heightPx: 531, minKb: 20, maxKb: 50, format: 'JPEG', notes: '3.5cm x 4.5cm, plain light background' },
     signature: { widthPx: 472, heightPx: 236, minKb: 10, maxKb: 20, format: 'JPEG', notes: '4.0cm x 2.0cm, black/blue ink' }
   },
   UPSC: {
     applyUrl: 'https://upsconline.nic.in/',
-    photo: { widthPx: 550, heightPx: 550, minKb: 20, maxKb: 300, format: 'JPG', notes: '350x350 to 1000x1000 px' },
-    signature: { widthPx: 550, heightPx: 550, minKb: 20, maxKb: 300, format: 'JPG', notes: '350x350 to 1000x1000 px' }
+    photo: { widthPx: 550, heightPx: 550, minKb: 20, maxKb: 300, format: 'JPG', notes: '350x350 to 1000x1000 px, 3/4th face coverage' },
+    signature: { widthPx: 550, heightPx: 550, minKb: 20, maxKb: 300, format: 'JPG', notes: '350x350 to 1000x1000 px, dark ink on white paper' }
   },
   IBPS: {
     applyUrl: 'https://www.ibps.in/',
-    photo: { widthPx: 200, heightPx: 230, minKb: 20, maxKb: 50, format: 'JPG', notes: '4.5cm x 3.5cm passport photo' },
+    photo: { widthPx: 200, heightPx: 230, minKb: 20, maxKb: 50, format: 'JPG', notes: '4.5cm x 3.5cm passport color photo' },
     signature: { widthPx: 140, heightPx: 60, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Black ink, not in CAPITAL letters' }
   },
   RRB: {
     applyUrl: 'https://www.rrbapply.gov.in/',
     photo: { widthPx: 413, heightPx: 531, minKb: 30, maxKb: 70, format: 'JPEG', notes: '35mm x 45mm, plain white background' },
-    signature: { widthPx: 590, heightPx: 236, minKb: 30, maxKb: 70, format: 'JPEG', notes: '50mm x 20mm, running hand' }
+    signature: { widthPx: 590, heightPx: 236, minKb: 30, maxKb: 70, format: 'JPEG', notes: '50mm x 20mm, running hand in black/blue ink' }
+  },
+  WBPSC: {
+    applyUrl: 'https://psc.wb.gov.in/',
+    photo: { widthPx: 138, heightPx: 177, minKb: 20, maxKb: 100, format: 'JPG', notes: '3.5cm x 4.5cm at 100 DPI, light background' },
+    signature: { widthPx: 138, heightPx: 59, minKb: 10, maxKb: 20, format: 'JPG', notes: '3.5cm x 1.5cm, blue/black ink on white paper' }
+  },
+  WBPRB: {
+    applyUrl: 'https://prb.wb.gov.in/',
+    photo: { widthPx: 200, heightPx: 240, minKb: 10, maxKb: 50, format: 'JPG', notes: 'Recent color passport photo, plain white background' },
+    signature: { widthPx: 140, heightPx: 80, minKb: 10, maxKb: 30, format: 'JPG', notes: 'Full signature in running hand, black/blue ink' }
+  },
+  UPPSC: {
+    applyUrl: 'https://uppsc.up.nic.in/',
+    photo: { widthPx: 180, heightPx: 216, minKb: 20, maxKb: 50, format: 'JPG', notes: '3.5cm x 4.5cm, plain white/light background' },
+    signature: { widthPx: 216, heightPx: 108, minKb: 10, maxKb: 30, format: 'JPG', notes: 'Dark ink signature on white sheet' }
+  },
+  UPSSSC: {
+    applyUrl: 'https://upsssc.gov.in/',
+    photo: { widthPx: 350, heightPx: 450, minKb: 20, maxKb: 50, format: 'JPG', notes: '3.5cm x 4.5cm, clear front view' },
+    signature: { widthPx: 350, heightPx: 150, minKb: 10, maxKb: 30, format: 'JPG', notes: '3.5cm x 1.5cm, running hand signature' }
+  },
+  BPSC: {
+    applyUrl: 'https://onlinebpsc.bihar.gov.in/',
+    photo: { widthPx: 250, heightPx: 250, minKb: 15, maxKb: 25, format: 'JPG', notes: '250x250 px, max 25 KB, plain background' },
+    signature: { widthPx: 220, heightPx: 100, minKb: 5, maxKb: 15, format: 'JPG', notes: '220x100 px, max 15 KB, black/blue ink' }
+  },
+  MPSC: {
+    applyUrl: 'https://mpsconline.gov.in/',
+    photo: { widthPx: 275, heightPx: 354, minKb: 20, maxKb: 50, format: 'JPG', notes: '3.5cm x 4.5cm, light background' },
+    signature: { widthPx: 275, heightPx: 118, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Black ink on white paper' }
+  },
+  MPPSC: {
+    applyUrl: 'https://mppsc.mp.gov.in/',
+    photo: { widthPx: 275, heightPx: 354, minKb: 25, maxKb: 200, format: 'JPG', notes: 'Color passport photo, white background' },
+    signature: { widthPx: 275, heightPx: 118, minKb: 25, maxKb: 200, format: 'JPG', notes: 'Clear dark ink signature' }
+  },
+  RPSC: {
+    applyUrl: 'https://sso.rajasthan.gov.in/',
+    photo: { widthPx: 240, heightPx: 320, minKb: 50, maxKb: 100, format: 'JPG', notes: '3.5cm x 4.5cm, 50-100 KB for Rajasthan SSO' },
+    signature: { widthPx: 280, heightPx: 120, minKb: 20, maxKb: 50, format: 'JPG', notes: '20-50 KB on white paper' }
+  },
+  TNPSC: {
+    applyUrl: 'https://apply.tnpscexams.in/',
+    photo: { widthPx: 276, heightPx: 354, minKb: 20, maxKb: 50, format: 'JPG', notes: '3.5cm x 4.5cm (200 DPI), name & date strip if required' },
+    signature: { widthPx: 276, heightPx: 118, minKb: 10, maxKb: 20, format: 'JPG', notes: '3.5cm x 1.5cm, running hand, no capitals' }
+  },
+  KPSC: {
+    applyUrl: 'https://kpsc.kar.nic.in/',
+    photo: { widthPx: 200, heightPx: 230, minKb: 20, maxKb: 50, format: 'JPG', notes: 'Standard passport size, light background' },
+    signature: { widthPx: 140, heightPx: 60, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Dark ink on white paper' }
+  },
+  'Kerala PSC': {
+    applyUrl: 'https://thulasi.psc.kerala.gov.in/',
+    photo: { widthPx: 150, heightPx: 200, minKb: 10, maxKb: 30, format: 'JPG', notes: '150x200 px with name & date printed at bottom' },
+    signature: { widthPx: 150, heightPx: 100, minKb: 10, maxKb: 30, format: 'JPG', notes: '150x100 px, dark ink on white background' }
+  },
+  OPSC: {
+    applyUrl: 'https://www.opsc.gov.in/',
+    photo: { widthPx: 200, heightPx: 240, minKb: 20, maxKb: 100, format: 'JPG', notes: '200x240 px, plain background' },
+    signature: { widthPx: 140, heightPx: 60, minKb: 10, maxKb: 50, format: 'JPG', notes: 'Clear dark ink signature' }
+  },
+  APSC: {
+    applyUrl: 'https://apsc.nic.in/',
+    photo: { widthPx: 200, heightPx: 250, minKb: 20, maxKb: 50, format: 'JPG', notes: '200x250 px passport photo' },
+    signature: { widthPx: 140, heightPx: 60, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Black/blue ink on white paper' }
+  },
+  JPSC: {
+    applyUrl: 'https://www.jpsc.gov.in/',
+    photo: { widthPx: 275, heightPx: 354, minKb: 20, maxKb: 50, format: 'JPG', notes: '3.5cm x 4.5cm, light background' },
+    signature: { widthPx: 275, heightPx: 118, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Black/blue ink on white paper' }
+  },
+  DSSSB: {
+    applyUrl: 'https://dsssbonline.nic.in/',
+    photo: { widthPx: 480, heightPx: 672, minKb: 50, maxKb: 300, format: 'JPG', notes: 'Postcard size 5x7 inch (480x672 px) or standard OARS spec' },
+    signature: { widthPx: 140, heightPx: 110, minKb: 10, maxKb: 40, format: 'JPG', notes: '140x110 px, black ink on white paper' }
+  },
+  'State PSC': {
+    applyUrl: '',
+    photo: { widthPx: 200, heightPx: 230, minKb: 20, maxKb: 50, format: 'JPG', notes: 'Standard State PSC passport photo (3.5cm x 4.5cm)' },
+    signature: { widthPx: 140, heightPx: 60, minKb: 10, maxKb: 20, format: 'JPG', notes: 'Clear dark ink signature on white paper' }
   },
   DEFAULT: {
     applyUrl: '',
@@ -47,16 +143,37 @@ const BOARD_SPECS = {
   }
 };
 
-const KEYWORDS = /\b(ssc|upsc|ibps|rrb|railway|psc|wbpsc|police|constable|clerk|po|recruitment|vacancy|notification|online form|exam)\b/i;
+const BOARD_PATTERNS = [
+  ['SSC', /\bssc\b/i],
+  ['UPSC', /\bupsc\b/i],
+  ['IBPS', /\bibps\b/i],
+  ['RRB', /\b(rrb|railway)\b/i],
+  ['WBPRB', /\b(wbprb|wb police|west bengal police|kolkata police)\b/i],
+  ['WBPSC', /\b(wbpsc|wbcs|west bengal psc)\b/i],
+  ['UPSSSC', /\bupsssc\b/i],
+  ['UPPSC', /\b(uppsc|up police|upprpb)\b/i],
+  ['BPSC', /\b(bpsc|bssc|bihar police)\b/i],
+  ['MPSC', /\b(mpsc|maharashtra police)\b/i],
+  ['MPPSC', /\b(mppsc|mpesb|vyapam)\b/i],
+  ['RPSC', /\b(rpsc|rsmssb|rssb|rajasthan police)\b/i],
+  ['TNPSC', /\b(tnpsc|tnusrb)\b/i],
+  ['Kerala PSC', /\b(kerala psc|thulasi|ktet)\b/i],
+  ['KPSC', /\b(kpsc|karnataka psc)\b/i],
+  ['OPSC', /\b(opsc|osssc|ossc)\b/i],
+  ['APSC', /\b(apsc|assam police|slprb)\b/i],
+  ['JPSC', /\b(jpsc|jssc)\b/i],
+  ['DSSSB', /\bdsssb\b/i],
+  ['State PSC', /\b(hpsc|hssc|ukpsc|cgpsc|gpsc|appsc|tspsc|tgpsc|ppsc|hppsc|psc)\b/i]
+];
+
+const KEYWORDS = /\b(ssc|upsc|ibps|rrb|railway|psc|wbpsc|wbprb|uppsc|upsssc|bpsc|mpsc|mppsc|rpsc|rsmssb|tnpsc|kpsc|opsc|apsc|jpsc|dsssb|hpsc|hssc|gpsc|appsc|tspsc|ppsc|police|constable|clerk|po|recruitment|vacancy|notification|online form|exam)\b/i;
 
 const slugify = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
 
 function detectOrg(title) {
-  if (/\bssc\b/i.test(title)) return 'SSC';
-  if (/\bupsc\b/i.test(title)) return 'UPSC';
-  if (/\bibps\b/i.test(title)) return 'IBPS';
-  if (/\b(rrb|railway)\b/i.test(title)) return 'RRB';
-  if (/\b(wbpsc|bpsc|uppsc|mppsc|rpsc|mpsc|tnpsc|kpsc|psc)\b/i.test(title)) return 'State PSC';
+  for (const [org, regex] of BOARD_PATTERNS) {
+    if (regex.test(title)) return org;
+  }
   return 'Other';
 }
 
@@ -87,7 +204,7 @@ async function fetchFeeds() {
   for (const feed of RSS_FEEDS) {
     try {
       const res = await parser.parseURL(feed.url);
-      for (const it of (res.items || []).slice(0, 25)) {
+      for (const it of (res.items || []).slice(0, 30)) {
         const title = (it.title || '').trim();
         const link = (it.link || '').trim();
         if (!title || !link || !KEYWORDS.test(title)) continue;
