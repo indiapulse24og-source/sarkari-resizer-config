@@ -1,0 +1,40 @@
+name: Sync Sarkari Exams
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Fetch and update exams.json
+        run: npm run sync-exams
+
+      - name: Commit and push if exams.json changed
+        run: |
+          if git diff --quiet exams.json && [ -z "$(git ls-files --others --exclude-standard exams.json)" ]; then
+            echo "No changes to exams.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exams.json
+          git commit -m "chore(data): update exam notifications [skip ci]"
+          git push
