@@ -1,0 +1,51 @@
+name: Daily Exam Config Update
+
+on:
+  schedule:
+    # Runs every day at 00:30 UTC (6:00 AM IST)
+    - cron: '30 0 * * *'
+  workflow_dispatch: # Allows you to also trigger it manually anytime
+
+permissions:
+  contents: write
+
+jobs:
+  update-config:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update lastUpdated date and prune expired exams
+        run: |
+          python3 - << 'EOF'
+          import json
+          from datetime import datetime, timezone, timedelta
+
+          ist = timezone(timedelta(hours=5, minutes=30))
+          today_str = datetime.now(ist).strftime("%Y-%m-%d")
+
+          with open("app-config.json", "r", encoding="utf-8") as f:
+              data = json.load(f)
+
+          # 1. Update lastUpdated to today's IST date
+          data["lastUpdated"] = today_str
+
+          # 2. Keep only exams whose lastDate is today or in the future
+          if "exams" in data and isinstance(data["exams"], list):
+              data["exams"] = [
+                  exam for exam in data["exams"]
+                  if exam.get("lastDate", "9999-12-31") >= today_str
+              ]
+
+          with open("app-config.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, indent=2, ensure_ascii=False)
+              f.write("\n")
+          EOF
+
+      - name: Commit and push updated app-config.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add app-config.json
+          git diff --staged --quiet || (git commit -m "Auto-update app-config.json ($(date -u +'%Y-%m-%d'))" && git push)
