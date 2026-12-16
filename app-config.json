@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "affiliateOffers": {
     "SSC": {
       "badge": "SSC CGL / CHSL Special",
@@ -59,17 +59,6 @@
       "signPresetId": "upsc-sign",
       "portalUrl": "https://upsconline.nic.in",
       "specSummary": "Photo & Sign: 20–300KB (Min 350×350px, Name + DOP required)"
-    },
-    {
-      "id": "rrb-ntpc-2026",
-      "title": "RRB NTPC Graduate & Undergraduate",
-      "board": "Railway",
-      "vacancies": "11,558 Posts",
-      "lastDate": "2026-12-15",
-      "photoPresetId": "rrb-photo",
-      "signPresetId": "ssc-sign",
-      "portalUrl": "https://www.rrbapply.gov.in",
-      "specSummary": "Photo: 20–50KB (White background mandatory) | Sign: 10–20KB"
     },
     {
       "id": "ibps-so-clerk",
