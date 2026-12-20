@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T02:33:22.740Z",
-  "totalCount": 845,
+  "updatedAt": "2026-12-20T02:29:33.726Z",
+  "totalCount": 881,
   "exams": [
     {
       "id": "opsc-aee-recruitment-2026-apply-online-for-758-civil-mechanical-posts-adda247",
@@ -1505,7 +1505,7 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "uppsc-pcs-j-recruitment-2026-notification-out-for-365-civil-judge-posts-check-ap",
@@ -1892,7 +1892,7 @@
         "notes": "Black ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "uttarakhand-police-vacancy-2026-out-apply-for-200-uksssc-police-si-posts-at-sssc",
@@ -2279,7 +2279,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bpsc-issues-notification-for-935-assistant-education-development-officer-vacanci",
@@ -2365,7 +2365,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "maharashtra-talathi-recruitment-2026-last-date-to-apply-online-november-27-2026-",
@@ -2540,6 +2540,49 @@
       "lastUpdated": "2026-12-15T03:29:07.697Z"
     },
     {
+      "id": "uppsc-ro-aro-recruitment-2026-last-date-to-apply-for-501-vacancies-today-check-e",
+      "title": "UPPSC RO ARO Recruitment 2026: Last Date to Apply for 501 Vacancies Today, Check Eligibility & Direct Link Here - Jagran Josh",
+      "organization": "UPPSC",
+      "applyStartDate": "2026-11-26",
+      "lastDate": "2026-12-17",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTFJzMEdtM1BPUlFPNWdQTFk0OUJfUjF4TmE4dmNBc2dKUUtYSVYzSG5YTnMyMUVQTUJxMEl6T3VYRmpOSUhzMUgtUUZXNWljNUNxX3pXbGczWU1qYmtNZGFQZzNEVU1ReTBmZWxLeVhsTU5yMG9rNU1rV0VmMTNGNkJLTXRBQ3ZqYXhvM2JnNVI2dGQwblA4UFdpT3g0NG0zNUdCMjQ2anZIZWprZDhIUUhyU1lHTjhhSzVONFd0OU51M3dEdzZIWURHYVBIbDFPdGlIM0p4RWpMYlNMS1haYWxQcUttRmViTkHSAfABQVVfeXFMUG5hMHdwMi1hc2ZodGRNbWV6MGtkcUQ0SGpXS2ZHSUF2TkN6Zmt5UUZpU2dRX01jc3pnT2ViYjdQY01nTUZXQl9XQmNYZUxqNV92UFcwVlFkbEZiZGR6Y0g2OTRVcmE2X2lNYzVUUUl2ejA0aVI5MUYtdTNvdnFSSThGYkZEbzhMN3l0UnNVZHJHdm1VMlFyVXVXVTRSclNnUGFrajZ1a2hYaXVKMnFETkJtNHZGUm0yN01STWlrX2Y1Qy1UYVdLOEhicnl2UFRMRXk1ZnVNWHdaaE03Sm54dmRfOWhSeXlZT3JGLXZEVVF6?oc=5",
+      "applyUrl": "https://uppsc.up.nic.in/",
+      "photo": {
+        "widthPx": 180,
+        "heightPx": 216,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm, plain white/light background"
+      },
+      "signature": {
+        "widthPx": 216,
+        "heightPx": 108,
+        "minKb": 10,
+        "maxKb": 30,
+        "format": "JPG",
+        "notes": "Dark ink signature on white sheet"
+      },
+      "photoSpecs": {
+        "widthPx": 180,
+        "heightPx": 216,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm, plain white/light background"
+      },
+      "signatureSpecs": {
+        "widthPx": 216,
+        "heightPx": 108,
+        "minKb": 10,
+        "maxKb": 30,
+        "format": "JPG",
+        "notes": "Dark ink signature on white sheet"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
       "id": "rrb-ntpc-graduate-recruitment-2026-application-status-out-check-steps-and-link-t",
       "title": "RRB NTPC Graduate Recruitment 2026 Application Status Out; Check Steps and Link to Check - Telegraph India",
       "organization": "RRB",
@@ -2709,7 +2752,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bpsc-agriculture-department-recruitment-2026-notification-out-check-vacancies-an",
@@ -2752,7 +2795,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-17T02:37:28.347Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bpsc-aedo-recruitment-2026-935-vacancies-announced-registration-begins-december-",
@@ -2838,7 +2881,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "karnataka-pu-lecturer-recruitment-2026-out-apply-for-778-posts-eligibility-and-l",
@@ -3397,7 +3440,7 @@
         "notes": "Clear dark ink signature"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-17T02:37:28.347Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rpsc-ras-exam-city-2026-out-at-rpsc-rajasthan-gov-in-adda247",
@@ -7353,7 +7396,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-10T03:33:54.047Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "saraswati-law-college-recruitment-2026-apply-offline-for-18-principal-assistant-",
@@ -8772,7 +8815,7 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-04T03:35:10.473Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "upsc-recruitment-2026-212-posts-apply-online-last-date-pw",
@@ -9202,7 +9245,7 @@
         "notes": "Clear dark ink signature"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "notification-for-common-recruitment-process-for-crp-po-mts-xvi",
@@ -9460,7 +9503,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "opsc-imo-recruitment-2026-27-apply-online-eligibility-pw",
@@ -14792,7 +14835,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "iit-kharagpur-senior-project-assistant-adm-accts-recruitment-2026-apply-online",
@@ -16512,7 +16555,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "tnpsc-tangedco-recruitment-2026-apply-for-1-166-posts-pw",
@@ -16598,7 +16641,7 @@
         "notes": "140x110 px, black ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "15000-home-guard-vacancies-to-be-recruited-in-bihar-notification-soon-adda247",
@@ -16684,7 +16727,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "ssc-grade-c-stenographer-ldce-recruitment-2026-notification-vacancies-eligibilit",
@@ -16770,7 +16813,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "gbpssi-financial-advisor-recruitment-2026-apply-offline",
@@ -18189,7 +18232,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bpsc-assistant-professor-recruitment-2027-notification-eligibility-vacancy-apply",
@@ -18490,7 +18533,7 @@
         "notes": "3.5cm x 1.5cm, blue/black ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "wbpsc-veterinary-officer-recruitment-2026-notification-out-for-237-posts-apply-o",
@@ -18533,7 +18576,7 @@
         "notes": "3.5cm x 1.5cm, blue/black ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-nursing-superintendent-answer-key-2026-out-at-rrb-indianrailways-gov-in-down",
@@ -18662,7 +18705,7 @@
         "notes": "Dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-18T02:36:55.902Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "tnpsc-annual-planner-2027-out-group-1-prelims-on-october-3-group-4-on-december-1",
@@ -18705,7 +18748,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-17T02:37:28.347Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "isi-project-linked-research-associate-ii-recruitment-2026-walkin",
@@ -19995,15 +20038,15 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "tnpsc-annual-planner-2027-out-check-notification-and-exam-dates-for-various-recr",
-      "title": "TNPSC annual planner 2027 out: Check notification and exam dates for various recruitment tests - The Times of India",
+      "title": "TNPSC annual planner 2027 out: Check notification and exam dates for various recruitment tests - India Today",
       "organization": "TNPSC",
       "applyStartDate": "2026-12-09",
       "lastDate": "2026-12-30",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOckJxbEJEQmtlVHgyODBPNmw2QU5tMnp6NzQ2Rk14ZWl2Z0dYMFRJWmJZWnFVbTZlT0JTOTBzZWwzTHM5WnBIZWJFbExvZU1LZUlWSmVwdDVsaWRhR2dxangwcENwV01jcHY3eXRmNDNCM0w2U0p6QXRESHFpbWkyWURtU1I0ODVnUzJ6RWRFQ2M0Y3NqLU1LbFRHRVFfbWdNNUZPZENsQUJ0OWVkMkVuTmUwRlZHNjlxMExjQ3dYRGNjZEJnTjJwbm9EMEJ6cmFXaUtJVzh2cjRZUHRaRWJyaHpmLVM1OUNsaXFDMjd0Zl9YX2dQVlBRbmJCWDNlWk3SAYQCQVVfeXFMT2ZnOVhOV3p1OFExZVZfZUtndm9kVkI4bjhzUDV4dWY3UWJsaTZ6ek5aMVY4Y2k4bXJiTVI5Ui1GNVF6RnMwaUdHQjQyYmZ5N3lSVFRCZTVIbEsyNUNqYWtUS20tMjNFOHNpeHVNcjFJSFhXdGMzemRSMkVnZUtKaWNEWkJVSzd1dlo2ZFFhcXpwYlJQeEJ4ajBaeGR0djc4c2FmOTNGMW42NURZcXRHY1ByS0xMbWZFbkotQVh2b2NNNWdxWmlkNVFDSmZ3MWJoQzk3b3pKZTV6U2lBU24tVDJPUG1lZnM4cldoX3M0Ynp0dXVSdmtLemd2TWlVWnRtZUc0S0c?oc=5",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRG9BSjdFRWJzSVFvN3IzY1BtZkc4cllaRjEyc3NBLWcwMEdxbXZvTUk3dVZjeGRKaU1qQ2IzTDhFRE93d3RzN05FOE9BRFNTSDRibUJKMjRGTWs3c2VNOFV6YVdpd3ZxSUNIbG1jcjhwbVFIbHljRk1iUVUzUTVQcXJJVGM2ZGNWdXluNzRqR2FKRW5ZN0t1UnlNTUJXQmROU1gxeGF3eGRRdkRNQjVWelg5WEVaYXR0dHZEVmkyR3Z4ZVVPQkYweTVsakplMm9vLXltelpqNkdWT01TRUVr?oc=5",
       "applyUrl": "https://apply.tnpscexams.in/",
       "photo": {
         "widthPx": 276,
@@ -20038,7 +20081,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "tnpsc-annual-planner-2027-released-check-group-1-2-2a-4-notification-and-exam-da",
@@ -20339,7 +20382,7 @@
         "notes": "220x100 px, max 15 KB, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "ibps-clerk-mains-exam-date-2026-out-check-exam-schedule-adda247",
@@ -22016,7 +22059,7 @@
         "notes": "140x110 px, black ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-station-master-syllabus-2026-check-subject-wise-topics-exam-pattern-and-cbat",
@@ -25456,7 +25499,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-ntpc-2026-exam-date-check-exam-schedule-for-graduate-and-ug-vacancies-adda24",
@@ -25500,49 +25543,6 @@
       },
       "specsVerified": false,
       "lastUpdated": "2026-12-18T02:36:55.902Z"
-    },
-    {
-      "id": "tnpsc-cts-notification-2026-out-for-1166-vacancies-check-official-pdf-and-apply-",
-      "title": "TNPSC CTS Notification 2026 Out for 1166 Non-Interview Posts, Check Exam Date and Apply Online Link - Adda247",
-      "organization": "TNPSC",
-      "applyStartDate": "2026-12-04",
-      "lastDate": "2027-01-04",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMDdGMlcyNkluM29SeUdPYWNkc19fRy0xZnJNVkpjb0NQYkhSS29Va3d5aENkVXFQVTF3ek9nNVdqdTB2MXE2NmVYVVNnWnhCa3dlYnRXZFVraHNReXpYdGxldG0tdG02OXFXY3ZYWVRXbzlialVXeA?oc=5",
-      "applyUrl": "https://apply.tnpscexams.in/",
-      "photo": {
-        "widthPx": 276,
-        "heightPx": 354,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "3.5cm x 4.5cm (200 DPI), name & date strip if required"
-      },
-      "signature": {
-        "widthPx": 276,
-        "heightPx": 118,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "3.5cm x 1.5cm, running hand, no capitals"
-      },
-      "photoSpecs": {
-        "widthPx": 276,
-        "heightPx": 354,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "3.5cm x 4.5cm (200 DPI), name & date strip if required"
-      },
-      "signatureSpecs": {
-        "widthPx": 276,
-        "heightPx": 118,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "3.5cm x 1.5cm, running hand, no capitals"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
     },
     {
       "id": "zp-chandrapur-recruitment-2026-apply-offline-for-2-gynecologist-mobile-gynecolog",
@@ -26832,7 +26832,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "pgimer-chandigarh-group-b-and-c-recruitment-2026-out-for-various-posts-apply-onl",
@@ -27090,7 +27090,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "wbpsc-clerkship-admit-card-2026-out-download-psc-clerkship-hall-ticket-pdf-adda2",
@@ -27176,7 +27176,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "iit-ropar-junior-research-fellow-jrf-physics-recruitment-2026-apply-online",
@@ -28681,7 +28681,7 @@
         "notes": "4.0cm x 2.0cm, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "upsc-opens-applications-for-direct-recruitment-to-government-posts-bw-education",
@@ -28767,7 +28767,7 @@
         "notes": "350x350 to 1000x1000 px, dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "goa-ssc-group-c-recruitment-2026-676-vacancies-apply-online-for-mts-driver-other",
@@ -28810,7 +28810,7 @@
         "notes": "4.0cm x 2.0cm, black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "upsc-recruitment-2026-apply-for-8-posts-online-pw",
@@ -28853,7 +28853,7 @@
         "notes": "350x350 to 1000x1000 px, dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "uksssc-graduate-level-recruitment-2026-apply-online-started-for-293-group-c-post",
@@ -28861,7 +28861,7 @@
       "organization": "Other",
       "applyStartDate": "2026-12-15",
       "lastDate": "2027-01-05",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcmo2aWktQmpDNC1RWlZVc0Z3QU54OEZLaVZua3VYQkptVlZLekwtekhtVFU1d3l4VVVhYmVsS1BlR1F0TDBsN0Jrak5pd3JNUGF3VnB4ekZPV1BwTnhpTU1aNGpaVV9OMk1vREVhMG4xYmRaZmMybUc0MTU0WndLeUd3Sl9yRGdrX05ZYlRDQmg2WE9pOFo2MWJLQkx5YXBjU3BHYWZ5dTBzUnZkaGhJNjN3VjZCOVBtOTNFV0JLWGxHWXREZVRkbFh2WTFlc0tvdWJYazlSWTROOVNuQ1gxeVdjelBmNFo2cVoteEVOUElQam9pVGx5bWV6MHV0aG_SAf8BQVVfeXFMTnJqNmlpLUJqQzQtUVpWVXNGd0FOeDhGS2lWbmt1WEJKbVZWS3pMLXpIbVRVNXd5eFVVYWJlbEtQZUdRdEwwbDdCa2pOaXdyTVBhd1ZweHpGT1dQcE54aU1NWjRqWlVfTjJNb0RFYTBuMWJkWmZjMm1HNDE1NFp3S3lHd0pfckRna19OWWJUQ0JoNlhPaThaNjFiS0JMeWFwY1NwR2FmeXUwc1J2ZGhoSTYzd1Y2QjlQbTkzRVdCS1hsR1l0RGVUZGxYdlkxZXNLb3ViWGs5Ulk0TjlTbkNYMXlXY3pQZjRaNnFaLXhFTlBJUGpvaVRseW1lejB1dGhv?oc=5",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcVBkNmpqbWxqSWcwbVBmNEFjNUQ4bGFkc01ZaTJlUU1VVEoyemdLWFg4VHA3S01oS1o4VFlBTkEyQWJqRWRtSUgyZDdmMDIwWUF0bUl2dVd0ZmxJQnpfaWlTLXFzVkNhWGczeThrMUdfQk1LT3ZSay1FQWhqQkJvOUFDNl8tWTFxZHozQnJSVVdiSm9DbXFLMDJKOWV0eWdmQTF4ZTVuZXRlNTRyRkMyWWc5MHVGeW5QWlpSVGRDZlZkVEhVRDFja1ZNRGwzcGZrZmxCWW9oZmRuZFp4S0JxQXpMWEQ2Ml9hU2o4TnFiRkZWdUVqTThTdNIB_wFBVV95cUxOcmo2aWktQmpDNC1RWlZVc0Z3QU54OEZLaVZua3VYQkptVlZLekwtekhtVFU1d3l4VVVhYmVsS1BlR1F0TDBsN0Jrak5pd3JNUGF3VnB4ekZPV1BwTnhpTU1aNGpaVV9OMk1vREVhMG4xYmRaZmMybUc0MTU0WndLeUd3Sl9yRGdrX05ZYlRDQmg2WE9pOFo2MWJLQkx5YXBjU3BHYWZ5dTBzUnZkaGhJNjN3VjZCOVBtOTNFV0JLWGxHWXREZVRkbFh2WTFlc0tvdWJYazlSWTROOVNuQ1gxeVdjelBmNFo2cVoteEVOUElQam9pVGx5bWV6MHV0aG8?oc=5",
       "applyUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcmo2aWktQmpDNC1RWlZVc0Z3QU54OEZLaVZua3VYQkptVlZLekwtekhtVFU1d3l4VVVhYmVsS1BlR1F0TDBsN0Jrak5pd3JNUGF3VnB4ekZPV1BwTnhpTU1aNGpaVV9OMk1vREVhMG4xYmRaZmMybUc0MTU0WndLeUd3Sl9yRGdrX05ZYlRDQmg2WE9pOFo2MWJLQkx5YXBjU3BHYWZ5dTBzUnZkaGhJNjN3VjZCOVBtOTNFV0JLWGxHWXREZVRkbFh2WTFlc0tvdWJYazlSWTROOVNuQ1gxeVdjelBmNFo2cVoteEVOUElQam9pVGx5bWV6MHV0aG_SAf8BQVVfeXFMTnJqNmlpLUJqQzQtUVpWVXNGd0FOeDhGS2lWbmt1WEJKbVZWS3pMLXpIbVRVNXd5eFVVYWJlbEtQZUdRdEwwbDdCa2pOaXdyTVBhd1ZweHpGT1dQcE54aU1NWjRqWlVfTjJNb0RFYTBuMWJkWmZjMm1HNDE1NFp3S3lHd0pfckRna19OWWJUQ0JoNlhPaThaNjFiS0JMeWFwY1NwR2FmeXUwc1J2ZGhoSTYzd1Y2QjlQbTkzRVdCS1hsR1l0RGVUZGxYdlkxZXNLb3ViWGs5Ulk0TjlTbkNYMXlXY3pQZjRaNnFaLXhFTlBJUGpvaVRseW1lejB1dGhv?oc=5",
       "photo": {
         "widthPx": 413,
@@ -28896,7 +28896,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bank-of-maharashtra-generalist-officer-recruitment-2026-out-for-500-vacancies-ap",
@@ -29197,7 +29197,7 @@
         "notes": "3.5cm x 1.5cm, running hand, no capitals"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "mahatransco-ae-recruitment-2027-short-notice-out-355-vacancies-for-assistant-exe",
@@ -30616,7 +30616,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "kptcl-recruitment-2027-notification-out-for-1-375-junior-station-attendant-junio",
@@ -30669,49 +30669,6 @@
       "lastDate": "2027-01-06",
       "notificationUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlJVVXdzZU9IWUlLNGN0eVp0T1hDUW1hc01TMjBDckFuNTZGSjE5ckNINFRPTW9ZNXhZUFFRb3E1WGhTaU9kRk9FVklfb0s4WUxIc3NuVVJNeW9HdGZ5bmFXOVc0Q212NUlJOVZyS0lSNThSWXQ3YktUdHRNc3FTamNYRnB0R2FO?oc=5",
       "applyUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQlJVVXdzZU9IWUlLNGN0eVp0T1hDUW1hc01TMjBDckFuNTZGSjE5ckNINFRPTW9ZNXhZUFFRb3E1WGhTaU9kRk9FVklfb0s4WUxIc3NuVVJNeW9HdGZ5bmFXOVc0Q212NUlJOVZyS0lSNThSWXQ3YktUdHRNc3FTamNYRnB0R2FO?oc=5",
-      "photo": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signature": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-18T02:36:55.902Z"
-    },
-    {
-      "id": "up-tgt-apply-online-2026-link-reopened-exam-on-23-24-december-adda247",
-      "title": "UP TGT Apply Online 2026 Link Reopened, Exam on 23-24 December - Adda247",
-      "organization": "Other",
-      "applyStartDate": "2026-12-16",
-      "lastDate": "2027-01-06",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZmJLa0d0SFJSMTRZUE5pcVI3eHNvRTlmUnpXcXMyd01nZFl6OHkwOUpUX1FUVWdFaFRaem1vZkhxMWxNUjRobWJybks4QjJZaER3cUotdV9mZWNFdWlrazF2Ni1QRGFzXzhHN0xQNmV0UFV2YmJ3?oc=5",
-      "applyUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZmJLa0d0SFJSMTRZUE5pcVI3eHNvRTlmUnpXcXMyd01nZFl6OHkwOUpUX1FUVWdFaFRaem1vZkhxMWxNUjRobWJybks4QjJZaER3cUotdV9mZWNFdWlrazF2Ni1QRGFzXzhHN0xQNmV0UFV2YmJ3?oc=5",
       "photo": {
         "widthPx": 413,
         "heightPx": 531,
@@ -30831,7 +30788,7 @@
         "notes": "50mm x 20mm, running hand in black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-station-master-exam-date-2026-check-schedule-for-1265-vacancies-adda247",
@@ -30874,7 +30831,7 @@
         "notes": "50mm x 20mm, running hand in black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-station-master-exam-date-2026-out-for-1265-posts-exam-in-feb-2027-career-pow",
@@ -30917,7 +30874,7 @@
         "notes": "50mm x 20mm, running hand in black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "rrb-ntpc-city-intimation-slip-2026-out-download-graduate-cbt-1-city-slip-adda247",
@@ -31519,7 +31476,179 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ap-police-constable-notification-2026-last-date-to-apply-online-16-december-for-",
+      "title": "AP Police Constable Recruitment 2026 Out, Apply Online Extended Till 26 Dec for 1156 Posts - Career Power",
+      "organization": "Other",
+      "applyStartDate": "2026-12-14",
+      "lastDate": "2027-01-07",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVGJWY0pDSjF4cVY5Rzd6N0g5TFgyclhQMDJzd2NZd1ZGR2tXUFVxU09fM0VLSGxfc1QwRmdvTG1zZ25XelB6SW5HeHIwckZYUjBhSmNDUUQ3eDhBcEN2Zks4TE1XLU9tLVVQczQzb2ZYYklKSEtycQ?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVGJWY0pDSjF4cVY5Rzd6N0g5TFgyclhQMDJzd2NZd1ZGR2tXUFVxU09fM0VLSGxfc1QwRmdvTG1zZ25XelB6SW5HeHIwckZYUjBhSmNDUUQ3eDhBcEN2Zks4TE1XLU9tLVVQczQzb2ZYYklKSEtycQ?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "odisha-police-constable-exam-date-2026-official-schedule-soon-for-7268-vacancies",
+      "title": "Odisha Police Constable Exam Date 2026, Official Schedule Soon for 7268 Vacancies - Career Power",
+      "organization": "Other",
+      "applyStartDate": "2026-12-17",
+      "lastDate": "2027-01-07",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMnQ1Z2lyay1pRkV1S3hRRlNUemUxbVN6NXVDcXkzT2xuT3Q1YloybHVhaGphdjhMZHoyd291ZHZFOExQS2ZlMzVoZFFrSGtJRTJJSWEwZzdCVEMwNWpYYUdBTE0yWXRBOEdmTkh6T1U3cDlaOTRLRnA4bEY?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMnQ1Z2lyay1pRkV1S3hRRlNUemUxbVN6NXVDcXkzT2xuT3Q1YloybHVhaGphdjhMZHoyd291ZHZFOExQS2ZlMzVoZFFrSGtJRTJJSWEwZzdCVEMwNWpYYUdBTE0yWXRBOEdmTkh6T1U3cDlaOTRLRnA4bEY?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "nmdc-recruitment-2026-short-notice-out-for-408-junior-engineer-maintenance-assis",
+      "title": "NMDC Recruitment 2026 Short Notice Out For 408 Junior Engineer & Maintenance Assistant Posts - Adda247",
+      "organization": "Other",
+      "applyStartDate": "2026-12-17",
+      "lastDate": "2027-01-07",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMGc0RHdjc1ZNZ0ZBUXg1UFRXUGhJT3ZlZnNad3BmNElicm9ENzVZUWpKVE0zNmhKM0dSWC1EWi1OWngwcGhBSWpnYnlaZUYxRTd4alRkVk5RRk03Z0h6SXNCSEVNSFBVVnlsZDdnWGZaQWtybmxPdEszWQ?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kMGc0RHdjc1ZNZ0ZBUXg1UFRXUGhJT3ZlZnNad3BmNElicm9ENzVZUWpKVE0zNmhKM0dSWC1EWi1OWngwcGhBSWpnYnlaZUYxRTd4alRkVk5RRk03Z0h6SXNCSEVNSFBVVnlsZDdnWGZaQWtybmxPdEszWQ?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "up-tgt-apply-online-2026-link-reopened-exam-on-23-24-december-adda247",
+      "title": "UP TGT Apply Online 2026 Link Reopened, Last Date, Exam on 23-24 December - Adda247",
+      "organization": "Other",
+      "applyStartDate": "2026-12-16",
+      "lastDate": "2027-01-08",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZmJLa0d0SFJSMTRZUE5pcVI3eHNvRTlmUnpXcXMyd01nZFl6OHkwOUpUX1FUVWdFaFRaem1vZkhxMWxNUjRobWJybks4QjJZaER3cUotdV9mZWNFdWlrazF2Ni1QRGFzXzhHN0xQNmV0UFV2YmJ3?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZmJLa0d0SFJSMTRZUE5pcVI3eHNvRTlmUnpXcXMyd01nZFl6OHkwOUpUX1FUVWdFaFRaem1vZkhxMWxNUjRobWJybks4QjJZaER3cUotdV9mZWNFdWlrazF2Ni1QRGFzXzhHN0xQNmV0UFV2YmJ3?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "kea-fda-sda-recruitment-2026-out-for-5431-posts-apply-last-day-today-4-december-",
@@ -31562,50 +31691,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "ap-police-constable-notification-2026-last-date-to-apply-online-16-december-for-",
-      "title": "AP Police Constable Recruitment 2026 Out, Apply Online Extended Till 26 Dec for 1156 Posts - Career Power",
-      "organization": "Other",
-      "applyStartDate": "2026-12-14",
-      "lastDate": "2027-01-08",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVGJWY0pDSjF4cVY5Rzd6N0g5TFgyclhQMDJzd2NZd1ZGR2tXUFVxU09fM0VLSGxfc1QwRmdvTG1zZ25XelB6SW5HeHIwckZYUjBhSmNDUUQ3eDhBcEN2Zks4TE1XLU9tLVVQczQzb2ZYYklKSEtycQ?oc=5",
-      "applyUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zVGJWY0pDSjF4cVY5Rzd6N0g5TFgyclhQMDJzd2NZd1ZGR2tXUFVxU09fM0VLSGxfc1QwRmdvTG1zZ25XelB6SW5HeHIwckZYUjBhSmNDUUQ3eDhBcEN2Zks4TE1XLU9tLVVQczQzb2ZYYklKSEtycQ?oc=5",
-      "photo": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signature": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bank-of-maharashtra-notification-2026-out-for-500-generalist-officer-vacancies-c",
@@ -31648,7 +31734,7 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "bank-of-maharashtra-recruitment-2026-apply-online-starts-for-500-scale-2-general",
@@ -31658,49 +31744,6 @@
       "lastDate": "2027-01-08",
       "notificationUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IMDV1TnJURWUtTTNjQ0g0NzJnbThRci1zZUdaSTdBTWRDZHUtaWVJdFRXREQza2RPeVd5eFZTOXYzc0liQXllTWE3a2FsWXgtZXN2eGQ2T2EzUURHRE1faVh2amZUMkdyQVh5UjRTTVY5eURoU1VsRmtjMA?oc=5",
       "applyUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IMDV1TnJURWUtTTNjQ0g0NzJnbThRci1zZUdaSTdBTWRDZHUtaWVJdFRXREQza2RPeVd5eFZTOXYzc0liQXllTWE3a2FsWXgtZXN2eGQ2T2EzUURHRE1faVh2amZUMkdyQVh5UjRTTVY5eURoU1VsRmtjMA?oc=5",
-      "photo": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signature": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "odisha-police-constable-exam-date-2026-official-schedule-soon-for-7268-vacancies",
-      "title": "Odisha Police Constable Exam Date 2026, Official Schedule Soon for 7268 Vacancies - Career Power",
-      "organization": "Other",
-      "applyStartDate": "2026-12-17",
-      "lastDate": "2027-01-08",
-      "notificationUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMnQ1Z2lyay1pRkV1S3hRRlNUemUxbVN6NXVDcXkzT2xuT3Q1YloybHVhaGphdjhMZHoyd291ZHZFOExQS2ZlMzVoZFFrSGtJRTJJSWEwZzdCVEMwNWpYYUdBTE0yWXRBOEdmTkh6T1U3cDlaOTRLRnA4bEY?oc=5",
-      "applyUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5aMnQ1Z2lyay1pRkV1S3hRRlNUemUxbVN6NXVDcXkzT2xuT3Q1YloybHVhaGphdjhMZHoyd291ZHZFOExQS2ZlMzVoZFFrSGtJRTJJSWEwZzdCVEMwNWpYYUdBTE0yWXRBOEdmTkh6T1U3cDlaOTRLRnA4bEY?oc=5",
       "photo": {
         "widthPx": 413,
         "heightPx": 531,
@@ -32561,49 +32604,6 @@
       "lastDate": "2027-01-08",
       "notificationUrl": "https://www.freejobalert.com/articles/district-urban-development-cell-dakshina-kannada-recruitment-2026-3091767",
       "applyUrl": "https://www.freejobalert.com/articles/district-urban-development-cell-dakshina-kannada-recruitment-2026-3091767",
-      "photo": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signature": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 413,
-        "heightPx": 531,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "Standard 3.5cm x 4.5cm passport photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 300,
-        "heightPx": 120,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Clear dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-18T02:36:55.902Z"
-    },
-    {
-      "id": "hprca-recruitment-2026-apply-online-for-14-junior-coach-posts",
-      "title": "HPRCA Recruitment 2026 – Apply Online for 14 Junior Coach Posts",
-      "organization": "Other",
-      "applyStartDate": "2026-12-18",
-      "lastDate": "2027-01-08",
-      "notificationUrl": "https://www.freejobalert.com/articles/hprca-recruitment-2026-junior-coach-job-trainee-3091765",
-      "applyUrl": "https://www.freejobalert.com/articles/hprca-recruitment-2026-junior-coach-job-trainee-3091765",
       "photo": {
         "widthPx": 413,
         "heightPx": 531,
@@ -34271,7 +34271,7 @@
         "notes": "350x350 to 1000x1000 px, dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "cbi-dsp-ldce-2027-recruitment-notification-out-apply-online-exam-date-vacancy-de",
@@ -34357,7 +34357,7 @@
         "notes": "50mm x 20mm, running hand in black/blue ink"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "kea-ao-aao-recruitment-2026-notification-out-for-1-082-vacancies-apply-online-he",
@@ -34400,14 +34400,100 @@
         "notes": "Clear dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "tnpsc-cts-notification-2026-out-for-1166-vacancies-check-official-pdf-and-apply-",
+      "title": "TNPSC CTS Notification 2026 Out for 1166 Non-Interview Posts, Exam Date, & Apply Online till 6 January 2027 - Adda247",
+      "organization": "TNPSC",
+      "applyStartDate": "2026-12-04",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMDdGMlcyNkluM29SeUdPYWNkc19fRy0xZnJNVkpjb0NQYkhSS29Va3d5aENkVXFQVTF3ek9nNVdqdTB2MXE2NmVYVVNnWnhCa3dlYnRXZFVraHNReXpYdGxldG0tdG02OXFXY3ZYWVRXbzlialVXeA?oc=5",
+      "applyUrl": "https://apply.tnpscexams.in/",
+      "photo": {
+        "widthPx": 276,
+        "heightPx": 354,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm (200 DPI), name & date strip if required"
+      },
+      "signature": {
+        "widthPx": 276,
+        "heightPx": 118,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "3.5cm x 1.5cm, running hand, no capitals"
+      },
+      "photoSpecs": {
+        "widthPx": 276,
+        "heightPx": 354,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm (200 DPI), name & date strip if required"
+      },
+      "signatureSpecs": {
+        "widthPx": 276,
+        "heightPx": 118,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "3.5cm x 1.5cm, running hand, no capitals"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "hprca-recruitment-2026-apply-online-for-14-junior-coach-posts",
+      "title": "HPRCA Junior Coach Recruitment 2026 – Apply Online for 14 Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-18",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/hprca-recruitment-2026-junior-coach-job-trainee-3091765",
+      "applyUrl": "https://www.freejobalert.com/articles/hprca-recruitment-2026-junior-coach-job-trainee-3091765",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "apsc-assistant-accounts-officer-recruitment-2026-notification-out-for-12-apgcl-p",
       "title": "APSC Assistant Accounts Officer Recruitment 2026 Notification Out for 12 APGCL Posts, Apply Online - Adda247",
       "organization": "APSC",
       "applyStartDate": "2026-12-18",
-      "lastDate": "2027-01-08",
+      "lastDate": "2027-01-09",
       "notificationUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODJERUNfYnhpMlMxWlp2cGxKVXViU1dmY3FiMDM0UDhzUHp1djlMNElSTGkzN2Z5SGNHX19NcG5NZG0tLTNfSEtkTW9jN3hwTnROMHBuZkUzU1hxajYyUGRsVmZZdmh3WnBjZVptTlluODlJb0d4Y3EzNHFUS3B2cEw1UjVvbUM1R2F5TTlB?oc=5",
       "applyUrl": "https://apsc.nic.in/",
       "photo": {
@@ -34443,1555 +34529,7 @@
         "notes": "Black/blue ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "admit-card-link-for-the-exam-scheduled-from-14th-15th-dec-2026",
-      "title": "Objection Link for DSSSB Exam Held on 14 and 15 Dec 2026",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-12-12",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "online-preliminary-exam-call-letter-for-crp-rrbs-xv-office-assistant-multipurpos",
-      "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
-      "organization": "IBPS",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.ibps.in/index.php/rural-bank-xv/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "former-chairmen-of-ibps",
-      "title": "Former Chairmen of IBPS",
-      "organization": "IBPS",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.ibps.in/index.php/chairmen/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "ibps-social-responsibility",
-      "title": "IBPS Social Responsibility",
-      "organization": "IBPS",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.ibps.in/index.php/csr/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "ieb-direct-recruitment-drive-for-management-trainees-and-managers-registration-f",
-      "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "personnel-selection-services-for-recruitment-promotion-and-placement",
-      "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
-      "organization": "IBPS",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.ibps.in/index.php/services",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registration-from-30-nov-2026",
-      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-12-04",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "rcf-recruitment-of-various-posts-registration-from-05-dec-2026",
-      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-12-10",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026",
-      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-12-10",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
-      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-12-10",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026",
-      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
-      "organization": "IBPS",
-      "applyStartDate": "2026-12-10",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-      "applyUrl": "https://www.ibps.in/",
-      "photo": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "photoSpecs": {
-        "widthPx": 200,
-        "heightPx": 230,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "4.5cm x 3.5cm passport color photo"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 60,
-        "minKb": 10,
-        "maxKb": 20,
-        "format": "JPG",
-        "notes": "Black ink, not in CAPITAL letters"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "eop-for-pwd-employees-of-upsc",
-      "title": "EOP for PwD Employees of UPSC",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.upsc.gov.in/about-us/#equal-opportunity-policy",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "previous-exam-details",
-      "title": "Previous Exam Details",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.upsc.gov.in/previous-exam-details/",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "upsc-pratibha-setuopen-in-new",
-      "title": "UPSC PRATIBHA Setuopen_in_new",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://upsconline.gov.in/miscellaneous/pdoiac/",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "online-recruitment-application-ora-open-in-new",
-      "title": "Recruitment Representation on Question Papersopen_in_new",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://upsconline.nic.in/",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "schedule-for-recruitment-tests-and-interviews",
-      "title": "Schedule for Recruitment Tests and Interviews",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "recruitment-representation-on-question-papers",
-      "title": "Recruitment Representation on Question Papers",
-      "organization": "UPSC",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
-      "applyUrl": "https://upsconline.nic.in/",
-      "photo": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signature": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
-      },
-      "signatureSpecs": {
-        "widthPx": 550,
-        "heightPx": 550,
-        "minKb": 20,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "notice-of-exam-and-circulars",
-      "title": "Notice of Exam and Circulars",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/notice-of-exam",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "all-oms-related-to-combined-exam",
-      "title": "All OMs Related to Combined Exam",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/all-oms-related-combined-exam",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "recruitment-rules-of-combined-exam",
-      "title": "Recruitment Rules of Combined Exam",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/recruitment-rules-combined-exam",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "instructions-to-exam-functionaries",
-      "title": "Instructions to Exam Functionaries",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/instructions-exam-functionary",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "annexures-i-to-xi-for-exam-functionaries",
-      "title": "Annexures (I to XI) for Exam Functionaries",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/annexures-i-xi-exam-functionaries",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "report-performas-for-exam-functionaries",
-      "title": "Report Performas for Exam Functionaries",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/report-performas-exam-functionaries",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2018",
-      "title": "Question Bank Online Exam 2018",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2018",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2019",
-      "title": "Question Bank Online Exam 2019",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2021",
-      "title": "Question Bank Online Exam 2021",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/dsssb-previous-year-paper-2021",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2022",
-      "title": "Question Bank Online Exam 2022",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2022",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2023",
-      "title": "Question Bank Online Exam 2023",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2023",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2024",
-      "title": "Question Bank Online Exam 2024",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2024",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "question-bank-online-exam-2025",
-      "title": "Question Bank Online Exam 2025",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2025",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "dsssb-deptt-documents",
-      "title": "DSSSB Deptt Documents",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://delhi.gov.in/centralized-cos?field_cos_no_value=&title=&field_cos_type_target_id_1=All&field_date_value=&field_date_value_1=&field_domain_id_value=DSSSB&field_pdf_content_value=&field_subject_value=",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "objection-link-for-dsssb-examination-post-code-804-26-grade-ii-gnctdss-assistant",
-      "title": "Objection Link for DSSSB Examination – Post Code: 804/26, (Grade - II (GNCTDSS) / Assistant Section Officer)",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.digialm.com//EForms/configuredHtml/1258/102404/login.html",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "vacancy-notice-advertisement-no-03-2026",
-      "title": "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-032026-various-posts-post-code-2126-4526-closing-date-0",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "vacancy-advertised",
-      "title": "Vacancy Advertised",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb-vacancies",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "link-for-online-exam-mock-test",
-      "title": "LINK FOR ONLINE EXAM MOCK TEST",
-      "organization": "DSSSB",
-      "applyStartDate": "2026-11-30",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
-      "applyUrl": "https://dsssbonline.nic.in/",
-      "photo": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signature": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "photoSpecs": {
-        "widthPx": 480,
-        "heightPx": 672,
-        "minKb": 50,
-        "maxKb": 300,
-        "format": "JPG",
-        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
-      },
-      "signatureSpecs": {
-        "widthPx": 140,
-        "heightPx": 110,
-        "minKb": 10,
-        "maxKb": 40,
-        "format": "JPG",
-        "notes": "140x110 px, black ink on white paper"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
-    },
-    {
-      "id": "uppsc-exam-calendar-2026",
-      "title": "UPPSC Exam Calendar 2026",
-      "organization": "UPPSC",
-      "applyStartDate": "2026-12-01",
-      "lastDate": "2027-01-09",
-      "notificationUrl": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
-      "applyUrl": "https://uppsc.up.nic.in/",
-      "photo": {
-        "widthPx": 180,
-        "heightPx": 216,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "3.5cm x 4.5cm, plain white/light background"
-      },
-      "signature": {
-        "widthPx": 216,
-        "heightPx": 108,
-        "minKb": 10,
-        "maxKb": 30,
-        "format": "JPG",
-        "notes": "Dark ink signature on white sheet"
-      },
-      "photoSpecs": {
-        "widthPx": 180,
-        "heightPx": 216,
-        "minKb": 20,
-        "maxKb": 50,
-        "format": "JPG",
-        "notes": "3.5cm x 4.5cm, plain white/light background"
-      },
-      "signatureSpecs": {
-        "widthPx": 216,
-        "heightPx": 108,
-        "minKb": 10,
-        "maxKb": 30,
-        "format": "JPG",
-        "notes": "Dark ink signature on white sheet"
-      },
-      "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "click-here-to-apply-for-advt-no-a-6-e-1-2026-u-p-judicial-service-civil-judge-ju",
@@ -36037,11 +34575,2935 @@
       "lastUpdated": "2026-12-19T02:33:22.740Z"
     },
     {
+      "id": "vikram-dev-university-ombudsperson-recruitment-2026-apply-offline",
+      "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356",
+      "applyUrl": "https://www.freejobalert.com/articles/vikram-dev-university-ombudsperson-recruitment-2026-3092356",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "lhmc-recruitment-2026-apply-offline-for-183-senior-resident-posts",
+      "title": "LHMC Recruitment 2026 – Apply Offline for 183 Senior Resident Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/lhmc-recruitment-2026-senior-resident-3092354",
+      "applyUrl": "https://www.freejobalert.com/articles/lhmc-recruitment-2026-senior-resident-3092354",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "gmc-office-assistant-recruitment-2026-apply-online-for-15-posts",
+      "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/gmc-office-assistant-recruitment-2026-3092352",
+      "applyUrl": "https://www.freejobalert.com/articles/gmc-office-assistant-recruitment-2026-3092352",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "gmc-multi-purpose-assistant-recruitment-2026-apply-online-for-12-posts",
+      "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/gmc-multi-purpose-assistant-recruitment-2026-3092350",
+      "applyUrl": "https://www.freejobalert.com/articles/gmc-multi-purpose-assistant-recruitment-2026-3092350",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "aic-stpinext-chief-operating-officer-recruitment-2026-apply-online",
+      "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348",
+      "applyUrl": "https://www.freejobalert.com/articles/aic-stpinext-chief-operating-officer-coo-recruitment-2026-3092348",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "abvmu-recruitment-2026-apply-online-for-9-professor-associate-professor-and-more",
+      "title": "ABVMU Recruitment 2026 – Apply Online for 9 Professor, Associate Professor and More Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346",
+      "applyUrl": "https://www.freejobalert.com/articles/abvmu-recruitment-2026-professor-associate-professor-3092346",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "upums-junior-research-assistant-recruitment-2026-apply-offline",
+      "title": "UPUMS Junior Research Assistant Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/upums-junior-research-assistant-recruitment-2026-3092344",
+      "applyUrl": "https://www.freejobalert.com/articles/upums-junior-research-assistant-recruitment-2026-3092344",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "bhagalpur-collectorate-recruitment-2026-apply-offline-for-10-case-worker-securit",
+      "title": "Bhagalpur Collectorate Recruitment 2026 – Apply Offline for 10 Case Worker, Security Guard and More Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/bhagalpur-collectorate-recruitment-2026-case-worker-3092342",
+      "applyUrl": "https://www.freejobalert.com/articles/bhagalpur-collectorate-recruitment-2026-case-worker-3092342",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "skrau-young-professional-ii-recruitment-2026-walkin",
+      "title": "SKRAU Young Professional II Recruitment 2026 – Walkin",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/skrau-young-professional-ii-recruitment-2026-3092340",
+      "applyUrl": "https://www.freejobalert.com/articles/skrau-young-professional-ii-recruitment-2026-3092340",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "kssm-accounting-assistant-recruitment-2026-apply-offline",
+      "title": "KSSM Accounting Assistant Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/kssm-accounting-assistant-we-care-project-recruitment-2026-3092338",
+      "applyUrl": "https://www.freejobalert.com/articles/kssm-accounting-assistant-we-care-project-recruitment-2026-3092338",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "kudumbashree-buds-teacher-recruitment-2026-apply-offline-for-44-posts",
+      "title": "Kudumbashree Buds Teacher Recruitment 2026 – Apply Offline for 44 Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/kudumbashree-buds-teacher-recruitment-2026-3092336",
+      "applyUrl": "https://www.freejobalert.com/articles/kudumbashree-buds-teacher-recruitment-2026-3092336",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "thrissur-district-court-recruitment-2026-apply-offline-for-4-office-attendant-ld",
+      "title": "Thrissur District Court Recruitment 2026 – Apply Offline for 4 Office Attendant, LD Typist and More Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/thrissur-district-court-recruitment-2026-office-attendant-ameen-3092334",
+      "applyUrl": "https://www.freejobalert.com/articles/thrissur-district-court-recruitment-2026-office-attendant-ameen-3092334",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "kv-gachibowli-special-educator-recruitment-2026-walkin",
+      "title": "KV Gachibowli Special Educator Recruitment 2026 – Walkin",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/kv-gachibowli-special-educator-recruitment-2026-3092332",
+      "applyUrl": "https://www.freejobalert.com/articles/kv-gachibowli-special-educator-recruitment-2026-3092332",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "gujarat-university-recruitment-2026-apply-online-for-7-teaching-assistant-teachi",
+      "title": "Gujarat University Recruitment 2026 – Apply Online for 7 Teaching Assistant, Teaching cum Research Associate Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/gujarat-university-recruitment-2026-teaching-assistant-3092330",
+      "applyUrl": "https://www.freejobalert.com/articles/gujarat-university-recruitment-2026-teaching-assistant-3092330",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "iit-roorkee-jrf-electronics-communication-engineering-recruitment-2026-apply-onl",
+      "title": "IIT Roorkee JRF (Electronics & Communication Engineering) Recruitment 2026 – Apply Online",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/iit-roorkee-jrf-electronics-communication-engineering-recruitment-2026-3092328",
+      "applyUrl": "https://www.freejobalert.com/articles/iit-roorkee-jrf-electronics-communication-engineering-recruitment-2026-3092328",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "iit-roorkee-project-assistant-earth-sciences-recruitment-2026-apply-online",
+      "title": "IIT Roorkee Project Assistant (Earth Sciences) Recruitment 2026 – Apply Online",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/iit-roorkee-project-assistant-earth-sciences-recruitment-2026-3092326",
+      "applyUrl": "https://www.freejobalert.com/articles/iit-roorkee-project-assistant-earth-sciences-recruitment-2026-3092326",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "iit-roorkee-project-associate-civil-engineering-recruitment-2026-apply-online",
+      "title": "IIT Roorkee Project Associate (Civil Engineering) Recruitment 2026 – Apply Online",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/iit-roorkee-project-associate-civil-engineering-recruitment-2026-3092324",
+      "applyUrl": "https://www.freejobalert.com/articles/iit-roorkee-project-associate-civil-engineering-recruitment-2026-3092324",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "kv-konni-recruitment-2026-walkin-for-2-tgt-prt-music-posts",
+      "title": "KV Konni Recruitment 2026 – Walkin for 2 TGT, PRT Music Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/kv-konni-recruitment-2026-tgt-prt-music-3092322",
+      "applyUrl": "https://www.freejobalert.com/articles/kv-konni-recruitment-2026-tgt-prt-music-3092322",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "dlsa-para-legal-volunteer-recruitment-2026-apply-offline",
+      "title": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/dlsa-para-legal-volunteer-recruitment-2026-3092320",
+      "applyUrl": "https://www.freejobalert.com/articles/dlsa-para-legal-volunteer-recruitment-2026-3092320",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "kgmu-senior-resident-sports-medicine-recruitment-2026-apply-offline",
+      "title": "KGMU Senior Resident (Sports Medicine) Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/kgmu-senior-resident-un-registered-recruitment-2026-3092318",
+      "applyUrl": "https://www.freejobalert.com/articles/kgmu-senior-resident-un-registered-recruitment-2026-3092318",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-apply-offli",
+      "title": "DLSA Hyderabad Receptionist cum Data Entry Operator Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-3092316",
+      "applyUrl": "https://www.freejobalert.com/articles/dlsa-hyderabad-receptionist-cum-data-entry-operator-recruitment-2026-3092316",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "zila-parishad-munger-head-clerk-recruitment-2026-apply-offline",
+      "title": "Zila Parishad Munger Head Clerk Recruitment 2026 – Apply Offline",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/zila-parishad-munger-head-clerk-pradhan-lipik-recruitment-2026-3092314",
+      "applyUrl": "https://www.freejobalert.com/articles/zila-parishad-munger-head-clerk-pradhan-lipik-recruitment-2026-3092314",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "krcl-recruitment-2026-walkin-for-30-senior-technical-assistant-junior-technical-",
+      "title": "KRCL Recruitment 2026 – Walkin for 30 Senior Technical Assistant, Junior Technical Assistant Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/krcl-recruitment-2026-junior-technical-assistant-3092312",
+      "applyUrl": "https://www.freejobalert.com/articles/krcl-recruitment-2026-junior-technical-assistant-3092312",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ggh-kakinada-cardiologist-recruitment-2026-walkin",
+      "title": "GGH Kakinada Cardiologist Recruitment 2026 – Walkin",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/ggh-kakinada-cardiologist-recruitment-2026-3092310",
+      "applyUrl": "https://www.freejobalert.com/articles/ggh-kakinada-cardiologist-recruitment-2026-3092310",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "hprca-clerk-recruitment-2026-apply-online-for-17-posts",
+      "title": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/hprca-clerk-ldr-on-regular-basis-recruitment-2026-3091213",
+      "applyUrl": "https://www.freejobalert.com/articles/hprca-clerk-ldr-on-regular-basis-recruitment-2026-3091213",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "visva-bharati-recruitment-2026-apply-online-for-4-junior-engineer-deputy-finance",
+      "title": "Visva-Bharati Recruitment 2026 – Apply Online for 4 Junior Engineer, Deputy Finance Officer and More Posts",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/visva-bharati-recruitment-2026-junior-engineer-3081264",
+      "applyUrl": "https://www.freejobalert.com/articles/visva-bharati-recruitment-2026-junior-engineer-3081264",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "hpnlu-field-investigator-recruitment-2026-walkin",
+      "title": "HPNLU Field Investigator Recruitment 2026 – Walkin",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://www.freejobalert.com/articles/hpnlu-field-investigator-recruitment-2026-walkin-3090121",
+      "applyUrl": "https://www.freejobalert.com/articles/hpnlu-field-investigator-recruitment-2026-walkin-3090121",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "j-k-bank-exam-date-2026-official-schedule-soon-for-1397-po-clerk-vacancies-caree",
+      "title": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies - Career Power",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMWRmaTI2dHNtX1lUb0hFdHlOb2NzWTNuQWVCZ3JpRWVIQTBES3BYUUl3SU5yd3pJMzJNWEdDSXBGRjdrTHM4RXVTUmJ4SmxwYWNwRXItMTAxdHdrOV9lWnhFMUZXVHNVaUlaSzJn?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMWRmaTI2dHNtX1lUb0hFdHlOb2NzWTNuQWVCZ3JpRWVIQTBES3BYUUl3SU5yd3pJMzJNWEdDSXBGRjdrTHM4RXVTUmJ4SmxwYWNwRXItMTAxdHdrOV9lWnhFMUZXVHNVaUlaSzJn?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ippb-recruitment-2026-notification-out-for-285-junior-associates-and-assistant-m",
+      "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window - Adda247",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cW4yYm1leEE4MkRrSXEyS3BxZHI2bWJiMlBiczJyVWMzX18tNnl0bkRweGNoX0VXSFFveWVzM1JlX001dTdSMkNzRWlXQS1tazhCaDFhcnV2TUQ3anlYemgzczdMcUhU?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1cW4yYm1leEE4MkRrSXEyS3BxZHI2bWJiMlBiczJyVWMzX18tNnl0bkRweGNoX0VXSFFveWVzM1JlX001dTdSMkNzRWlXQS1tazhCaDFhcnV2TUQ3anlYemgzczdMcUhU?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "wbpsc-sub-surveyor-exam-date-2026-out-check-official-schedule-for-1145-vacancies",
+      "title": "WBPSC Sub Surveyor Exam Date 2026 Out, Check Official Schedule for 1145 Vacancies - Career Power",
+      "organization": "WBPSC",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KdmxDdmNLTWFlRDB3ekhkRFdXMGtqS25CNEx4UUowT1h2b09xOTJWNlNLdFNPMFJyaFhrSlZpV29EUmNGRkdaSFZsX2NGQXpBNV90bkJtWllPYldIN24tM0NaZFdKRWxSMGwwZmg4UXZ5ckdFTnc?oc=5",
+      "applyUrl": "https://psc.wb.gov.in/",
+      "photo": {
+        "widthPx": 138,
+        "heightPx": 177,
+        "minKb": 20,
+        "maxKb": 100,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm at 100 DPI, light background"
+      },
+      "signature": {
+        "widthPx": 138,
+        "heightPx": 59,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "3.5cm x 1.5cm, blue/black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 138,
+        "heightPx": 177,
+        "minKb": 20,
+        "maxKb": 100,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm at 100 DPI, light background"
+      },
+      "signatureSpecs": {
+        "widthPx": 138,
+        "heightPx": 59,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "3.5cm x 1.5cm, blue/black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "hp-forest-guard-recruitment-2026-notification-out-for-468-vacancies-check-eligib",
+      "title": "HP Forest Guard Recruitment 2026: Notification Out for 468 Vacancies, Check Eligibility and Apply Online Date Here - Jagran Josh",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPanZib2toT2hZYjRLT0NMUkhmWk9Tc0ZodVBVZl9feTJQUGs4dGlTY0FzMUF2V1JDeTlxVmFib0tiMnNsRi1pZDVoTm54Vmg0U0x5SzRMcVo2Sy0zcEljU3gtcjBIODRVS1FFbFpFX3hTMFpKYTA5eDNzcVFtanpPOVl1a1VCSHBmV2Z6STdIeUxCZ2tnalY3TC1IR2dSYWNxellmM09OVWtheG1NOHZzdUt6OE5OSG0tQloyUXl1bXJuYVJIUjJ0NjY2T3Q1cWZGZEN5bHlUMFpMaGZLcXZDTFFmVS1BWDVpT2lrQjNmelNtNGfSAfoBQVVfeXFMTUtDRm9hN3ZRTGJldWV0TGU3Y21vbVprTEIwZTdkZkwtTnAzZmVJSm9PUVh5RFNBdXBOQk9DQUItMFduRUdGMkxMMG1uM1RFRnhSUUFMRHFXZnNfY0ZYM2dXcGxEYVhBeXJzZ3hrdnNLeU83LW41QS1zSF9yT3Z0Yi1wdjVfb2Z1YTZWZ2xieUhzVE91VHJOUk1jMC0xV1BpbV9ySzNjSkR0dnZ3bnJOZHZCeFRoejZkU0drNW02cG11RC0zVmRWOTNMdS1ic3Z2d2x3RTZYUE1Jc2tZdzFSb3JpUmN6eDVSX0xMYlNmcnB3c0tJYUpMSUp1Zw?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPanZib2toT2hZYjRLT0NMUkhmWk9Tc0ZodVBVZl9feTJQUGs4dGlTY0FzMUF2V1JDeTlxVmFib0tiMnNsRi1pZDVoTm54Vmg0U0x5SzRMcVo2Sy0zcEljU3gtcjBIODRVS1FFbFpFX3hTMFpKYTA5eDNzcVFtanpPOVl1a1VCSHBmV2Z6STdIeUxCZ2tnalY3TC1IR2dSYWNxellmM09OVWtheG1NOHZzdUt6OE5OSG0tQloyUXl1bXJuYVJIUjJ0NjY2T3Q1cWZGZEN5bHlUMFpMaGZLcXZDTFFmVS1BWDVpT2lrQjNmelNtNGfSAfoBQVVfeXFMTUtDRm9hN3ZRTGJldWV0TGU3Y21vbVprTEIwZTdkZkwtTnAzZmVJSm9PUVh5RFNBdXBOQk9DQUItMFduRUdGMkxMMG1uM1RFRnhSUUFMRHFXZnNfY0ZYM2dXcGxEYVhBeXJzZ3hrdnNLeU83LW41QS1zSF9yT3Z0Yi1wdjVfb2Z1YTZWZ2xieUhzVE91VHJOUk1jMC0xV1BpbV9ySzNjSkR0dnZ3bnJOZHZCeFRoejZkU0drNW02cG11RC0zVmRWOTNMdS1ic3Z2d2x3RTZYUE1Jc2tZdzFSb3JpUmN6eDVSX0xMYlNmcnB3c0tJYUpMSUp1Zw?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "hp-assistant-forest-guard-recruitment-2026-notification-out-for-468-afg-posts-ap",
+      "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online - Adda247",
+      "organization": "Other",
+      "applyStartDate": "2026-12-19",
+      "lastDate": "2027-01-09",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzBxeWp0NjZyUExXNU1LdndSeE5wMGdxdnNqSE1TTUp3T3Y3eDctWmxmSGpBdDA4MUdXRlBaejVkcmd3aGpRSDNfY0huUkRxZTdVZkpaT3FvZ2tXeEFDTnUtVmhCcTdoYjNSTmNfRFFYclIyWjRiSHdWdlFQZUlJVkc5WlpyazJJa0JCbzhienFucjl5?oc=5",
+      "applyUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzBxeWp0NjZyUExXNU1LdndSeE5wMGdxdnNqSE1TTUp3T3Y3eDctWmxmSGpBdDA4MUdXRlBaejVkcmd3aGpRSDNfY0huUkRxZTdVZkpaT3FvZ2tXeEFDTnUtVmhCcTdoYjNSTmNfRFFYclIyWjRiSHdWdlFQZUlJVkc5WlpyazJJa0JCbzhienFucjl5?oc=5",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signature": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "Standard 3.5cm x 4.5cm passport photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 300,
+        "heightPx": 120,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Clear dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "admit-card-link-for-the-exam-scheduled-from-14th-15th-dec-2026",
+      "title": "Objection Link for DSSSB Exam Held on 14 and 15 Dec 2026",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-12-12",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "online-preliminary-exam-call-letter-for-crp-rrbs-xv-office-assistant-multipurpos",
+      "title": "Online Exam Call Letter for CRP-RRBs-XV-Officer Scale-I, II & III",
+      "organization": "IBPS",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.ibps.in/index.php/rural-bank-xv/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "former-chairmen-of-ibps",
+      "title": "Former Chairmen of IBPS",
+      "organization": "IBPS",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.ibps.in/index.php/chairmen/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ibps-social-responsibility",
+      "title": "IBPS Social Responsibility",
+      "organization": "IBPS",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.ibps.in/index.php/csr/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ieb-direct-recruitment-drive-for-management-trainees-and-managers-registration-f",
+      "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/iebmtmnov26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "personnel-selection-services-for-recruitment-promotion-and-placement",
+      "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+      "organization": "IBPS",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.ibps.in/index.php/services",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "sbi-recruitment-of-sco-rajbhasha-adhikari-jmgs-i-registration-from-30-nov-2026",
+      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-04",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "rcf-recruitment-of-various-posts-registration-from-05-dec-2026",
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-10",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "ippb-recruitment-of-cyber-security-experts-registration-from-05-dec-2026",
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-10",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "dpa-recruitment-of-aee-and-atm-registration-from-05-dec-2026",
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-10",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "rbi-recruitment-for-the-post-of-officers-registration-from-04-dec-2026",
+      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-10",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "eop-for-pwd-employees-of-upsc",
+      "title": "EOP for PwD Employees of UPSC",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.upsc.gov.in/about-us/#equal-opportunity-policy",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "previous-exam-details",
+      "title": "Previous Exam Details",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.upsc.gov.in/previous-exam-details/",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "upsc-pratibha-setuopen-in-new",
+      "title": "UPSC PRATIBHA Setuopen_in_new",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://upsconline.gov.in/miscellaneous/pdoiac/",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "online-recruitment-application-ora-open-in-new",
+      "title": "Recruitment Representation on Question Papersopen_in_new",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://upsconline.nic.in/",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "schedule-for-recruitment-tests-and-interviews",
+      "title": "Schedule for Recruitment Tests and Interviews",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "recruitment-representation-on-question-papers",
+      "title": "Recruitment Representation on Question Papers",
+      "organization": "UPSC",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
+      "applyUrl": "https://upsconline.nic.in/",
+      "photo": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signature": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, 3/4th face coverage"
+      },
+      "signatureSpecs": {
+        "widthPx": 550,
+        "heightPx": 550,
+        "minKb": 20,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "350x350 to 1000x1000 px, dark ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "notice-of-exam-and-circulars",
+      "title": "Notice of Exam and Circulars",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/notice-of-exam",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "all-oms-related-to-combined-exam",
+      "title": "All OMs Related to Combined Exam",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/all-oms-related-combined-exam",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "recruitment-rules-of-combined-exam",
+      "title": "Recruitment Rules of Combined Exam",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/recruitment-rules-combined-exam",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "instructions-to-exam-functionaries",
+      "title": "Instructions to Exam Functionaries",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/instructions-exam-functionary",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "annexures-i-to-xi-for-exam-functionaries",
+      "title": "Annexures (I to XI) for Exam Functionaries",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/annexures-i-xi-exam-functionaries",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "report-performas-for-exam-functionaries",
+      "title": "Report Performas for Exam Functionaries",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/report-performas-exam-functionaries",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2018",
+      "title": "Question Bank Online Exam 2018",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2018",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2019",
+      "title": "Question Bank Online Exam 2019",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2019",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2021",
+      "title": "Question Bank Online Exam 2021",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/dsssb-previous-year-paper-2021",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2022",
+      "title": "Question Bank Online Exam 2022",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2022",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2023",
+      "title": "Question Bank Online Exam 2023",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2023",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2024",
+      "title": "Question Bank Online Exam 2024",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2024",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "question-bank-online-exam-2025",
+      "title": "Question Bank Online Exam 2025",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/doit/tab-content/question-bank-online-exam-2025",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "dsssb-deptt-documents",
+      "title": "DSSSB Deptt Documents",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://delhi.gov.in/centralized-cos?field_cos_no_value=&title=&field_cos_type_target_id_1=All&field_date_value=&field_date_value_1=&field_domain_id_value=DSSSB&field_pdf_content_value=&field_subject_value=",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "objection-link-for-dsssb-examination-post-code-804-26-grade-ii-gnctdss-assistant",
+      "title": "Objection Link for DSSSB Examination – Post Code: 804/26, (Grade - II (GNCTDSS) / Assistant Section Officer)",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.digialm.com//EForms/configuredHtml/1258/102404/login.html",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "vacancy-notice-advertisement-no-03-2026",
+      "title": "VACANCY NOTICE/ ADVERTISEMENT NO. 03/2026",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb/vacancy-notice-advertisement-no-032026-various-posts-post-code-2126-4526-closing-date-0",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "vacancy-advertised",
+      "title": "Vacancy Advertised",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "link-for-online-exam-mock-test",
+      "title": "LINK FOR ONLINE EXAM MOCK TEST",
+      "organization": "DSSSB",
+      "applyStartDate": "2026-11-30",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.digialm.com//OnlineAssessment/index.html?1258@@M37",
+      "applyUrl": "https://dsssbonline.nic.in/",
+      "photo": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "photoSpecs": {
+        "widthPx": 480,
+        "heightPx": 672,
+        "minKb": 50,
+        "maxKb": 300,
+        "format": "JPG",
+        "notes": "Postcard size 5x7 inch (480x672 px) or standard OARS spec"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 110,
+        "minKb": 10,
+        "maxKb": 40,
+        "format": "JPG",
+        "notes": "140x110 px, black ink on white paper"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "uppsc-exam-calendar-2026",
+      "title": "UPPSC Exam Calendar 2026",
+      "organization": "UPPSC",
+      "applyStartDate": "2026-12-01",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
+      "applyUrl": "https://uppsc.up.nic.in/",
+      "photo": {
+        "widthPx": 180,
+        "heightPx": 216,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm, plain white/light background"
+      },
+      "signature": {
+        "widthPx": 216,
+        "heightPx": 108,
+        "minKb": 10,
+        "maxKb": 30,
+        "format": "JPG",
+        "notes": "Dark ink signature on white sheet"
+      },
+      "photoSpecs": {
+        "widthPx": 180,
+        "heightPx": 216,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "3.5cm x 4.5cm, plain white/light background"
+      },
+      "signatureSpecs": {
+        "widthPx": 216,
+        "heightPx": 108,
+        "minKb": 10,
+        "maxKb": 30,
+        "format": "JPG",
+        "notes": "Dark ink signature on white sheet"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
       "id": "recruitment-cases-kept-on-hold-on-account-of-pending-litigations",
       "title": "Recruitment Cases kept on hold on account of Pending Litigations",
       "organization": "UPSC",
       "applyStartDate": "2026-12-02",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
       "applyUrl": "https://upsconline.nic.in/",
       "photo": {
@@ -36077,14 +37539,14 @@
         "notes": "350x350 to 1000x1000 px, dark ink on white paper"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "20-dec-2026-notice-regarding-district-information-slip-admit-card-for-advt-no-d-",
       "title": "20 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....",
       "organization": "UPPSC",
       "applyStartDate": "2026-12-12",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz",
       "applyUrl": "https://uppsc.up.nic.in/",
       "photo": {
@@ -36120,14 +37582,14 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "notice-regarding-email-id-of-uppsc",
       "title": "NOTICE REGARDING EMAIL-ID OF UPPSC...",
       "organization": "UPPSC",
       "applyStartDate": "2026-12-16",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
       "applyUrl": "https://uppsc.up.nic.in/",
       "photo": {
@@ -36163,14 +37625,14 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "15-jan-2027-notice-regarding-email-id-of-uppsc",
       "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
       "organization": "UPPSC",
       "applyStartDate": "2026-12-16",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
       "applyUrl": "https://uppsc.up.nic.in/",
       "photo": {
@@ -36206,14 +37668,14 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "crnssbl-recruitment-of-junior-officers-clerical-grade-registration-from-12-dec-2",
       "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
       "organization": "IBPS",
       "applyStartDate": "2026-12-18",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://ibpsreg.ibps.in/crnssbloct26/",
       "applyUrl": "https://www.ibps.in/",
       "photo": {
@@ -36249,14 +37711,14 @@
         "notes": "Black ink, not in CAPITAL letters"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "nsel-direct-recruitment-of-various-posts-registration-from-09-dec-2026",
       "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
       "organization": "IBPS",
       "applyStartDate": "2026-12-18",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://ibpsreg.ibps.in/nseclnove26/",
       "applyUrl": "https://www.ibps.in/",
       "photo": {
@@ -36292,14 +37754,14 @@
         "notes": "Black ink, not in CAPITAL letters"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     },
     {
       "id": "31-dec-2026-uppsc-exam-calendar-2026",
       "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
       "organization": "UPPSC",
       "applyStartDate": "2026-12-19",
-      "lastDate": "2027-01-09",
+      "lastDate": "2027-01-10",
       "notificationUrl": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
       "applyUrl": "https://uppsc.up.nic.in/",
       "photo": {
@@ -36335,7 +37797,93 @@
         "notes": "Dark ink signature on white sheet"
       },
       "specsVerified": false,
-      "lastUpdated": "2026-12-19T02:33:22.740Z"
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "rrb-group-d-vacancy-2026-27-out-35-600-posts-approved-check-post-wise-vacancy-de",
+      "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here - Jagran Josh",
+      "organization": "RRB",
+      "applyStartDate": "2026-12-20",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWEFnQXZLcVo3MFREWGhTTDRpQTJoV3ZhV1N2UTMtLTJqYVNJc0hUdjNDbVBfOWttR050NkhaaFpxRHRqcTdZbzlhV2F0SjByNF84M2ZyTmZiYUR0UTR5Q2wwRGVrR2owVVpZVEsxRGZzSXozR1ZYalpCaEpHeWlxMlpqbWJZTjZUOS1CM2p5Y2FzaDFnbThiOHNfN0ozRU9QNjB5bFRBRkg4OGh2amtYLWE1dVVzSE9ycGRMRE93bl9yeDh1czFjNl9IM0owS1lwRW5xR29udlRRYUVXUHlWV2d6ME5RQdIB7AFBVV95cUxQcW5uczNOMFJoU1hnT1RhNTZPNktIYWFkU1U0QzlrRmFmQWlHOGlNeThqYmgtYTVTS0IybnJyUmYzZzB2YzdrelZDWlFJaS1zdjM3WmJxcHF2ZmtJNk94UHpkcEpxUUp3aWhXaTk3ZnZadnZSSzZKM1Rka1NmdkNaRlFyb3pmT1FZSC1HQkdGUkc3bHMxeGxSa3JXQVVxQU9RMEFuald2SF9JTnR2RDhmM2hwVUJJZDRYaV9tM3NVa1VwTnl2ZHluSDk2RWhydzdSYm5IQjA1NV83UklWNGlmTE5MbEkxX3JHYzQtQg?oc=5",
+      "applyUrl": "https://www.rrbapply.gov.in/",
+      "photo": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 30,
+        "maxKb": 70,
+        "format": "JPEG",
+        "notes": "35mm x 45mm, plain white background"
+      },
+      "signature": {
+        "widthPx": 590,
+        "heightPx": 236,
+        "minKb": 30,
+        "maxKb": 70,
+        "format": "JPEG",
+        "notes": "50mm x 20mm, running hand in black/blue ink"
+      },
+      "photoSpecs": {
+        "widthPx": 413,
+        "heightPx": 531,
+        "minKb": 30,
+        "maxKb": 70,
+        "format": "JPEG",
+        "notes": "35mm x 45mm, plain white background"
+      },
+      "signatureSpecs": {
+        "widthPx": 590,
+        "heightPx": 236,
+        "minKb": 30,
+        "maxKb": 70,
+        "format": "JPEG",
+        "notes": "50mm x 20mm, running hand in black/blue ink"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
+    },
+    {
+      "id": "online-main-exam-call-letter-for-crp-csa-xvi",
+      "title": "Online Main Exam Call Letter for CRP-CSA-XVI",
+      "organization": "IBPS",
+      "applyStartDate": "2026-12-20",
+      "lastDate": "2027-01-10",
+      "notificationUrl": "https://www.ibps.in/index.php/clerical-cadre-xvi/",
+      "applyUrl": "https://www.ibps.in/",
+      "photo": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signature": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "photoSpecs": {
+        "widthPx": 200,
+        "heightPx": 230,
+        "minKb": 20,
+        "maxKb": 50,
+        "format": "JPG",
+        "notes": "4.5cm x 3.5cm passport color photo"
+      },
+      "signatureSpecs": {
+        "widthPx": 140,
+        "heightPx": 60,
+        "minKb": 10,
+        "maxKb": 20,
+        "format": "JPG",
+        "notes": "Black ink, not in CAPITAL letters"
+      },
+      "specsVerified": false,
+      "lastUpdated": "2026-12-20T02:29:33.726Z"
     }
   ]
 }
