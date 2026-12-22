@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "affiliateOffers": {
     "SSC": {
       "badge": "SSC CGL / CHSL Special",
@@ -59,17 +59,6 @@
       "signPresetId": "upsc-sign",
       "portalUrl": "https://upsconline.nic.in",
       "specSummary": "Photo & Sign: 20–300KB (Min 350×350px, Name + DOP required)"
-    },
-    {
-      "id": "ibps-so-clerk",
-      "title": "IBPS Clerk / Specialist Officer CRP",
-      "board": "Banking",
-      "vacancies": "6,100+ Posts",
-      "lastDate": "2026-12-21",
-      "photoPresetId": "ibps-photo",
-      "signPresetId": "ibps-sign",
-      "portalUrl": "https://www.ibps.in",
-      "specSummary": "Photo: 20–50KB (200×230px) | Sign: 10–20KB (140×60px)"
     }
   ]
 }
