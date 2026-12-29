@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "affiliateOffers": {
     "SSC": {
       "badge": "SSC CGL / CHSL Special",
@@ -38,17 +38,6 @@
     }
   },
   "exams": [
-    {
-      "id": "ssc-cgl-2027",
-      "title": "SSC Combined Graduate Level (CGL)",
-      "board": "SSC",
-      "vacancies": "14,500+ Posts",
-      "lastDate": "2026-12-28",
-      "photoPresetId": "ssc-photo",
-      "signPresetId": "ssc-sign",
-      "portalUrl": "https://ssc.gov.in",
-      "specSummary": "Photo: 20–50KB (350×450px) | Sign: 10–20KB"
-    },
     {
       "id": "upsc-cse-2027",
       "title": "UPSC Civil Services (IAS / IPS) Prelims",
